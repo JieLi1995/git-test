@@ -1,0 +1,15 @@
+# 行尾策略：仓库统一按 LF 存储，检出时不做平台转换
+* text=auto eol=lf
+
+# Windows 批处理脚本必须用 CRLF，否则 cmd 解析会出错
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制文件不做任何转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.exe binary
+*.dll binary
